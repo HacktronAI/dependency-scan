@@ -53,9 +53,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-HFW_SERVER = os.environ.get(
-    "HFW_SERVER", "https://api.hacktron.ai/v1/hfw"
-).rstrip("/")
+HFW_SERVER = os.environ.get("HFW_SERVER", "https://api.hacktron.ai/v1/hfw").rstrip("/")
 HFW_PUBLIC_BASE_URL = os.environ.get(
     "HFW_PUBLIC_BASE_URL", "https://hfw.hacktron.ai"
 ).rstrip("/")
