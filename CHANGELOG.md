@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/HacktronAI/dependency-scan/compare/v1.0.1...v1.0.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* query the production HFW verdict API ([9bcddf1](https://github.com/HacktronAI/dependency-scan/commit/9bcddf104731e17e64766c12cf3e793824a564ca))
+* query the production HFW verdict API ([8deaa1c](https://github.com/HacktronAI/dependency-scan/commit/8deaa1c48ec160196fde4ba9eafb962f50b4be35))
+
 ## [1.0.1](https://github.com/HacktronAI/dependency-scan/compare/v1.0.0...v1.0.1) (2026-11-19)
 
 
